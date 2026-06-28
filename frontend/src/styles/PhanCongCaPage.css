@@ -1,0 +1,264 @@
+/* Tối ưu hóa tổng thể */
+.lich-ca-page {
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.lich-ca-page h2 {
+    color: #ff7a00;
+    margin-bottom: 20px;
+}
+
+/* Bảng phân công */
+.lich-ca-table {
+    width: 100%;
+    border-collapse: separate;
+    /* Thay đổi thành separate để bo góc table */
+    border-spacing: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.lich-ca-table th {
+    background: #ff7a00;
+    color: white;
+    padding: 16px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.lich-ca-table td {
+    border: 1px solid #f3f4f6;
+    height: 140px;
+    vertical-align: top;
+    padding: 10px;
+    min-width: 130px;
+}
+
+/* Cột tên ca */
+.ten-ca {
+    font-weight: 700;
+    text-align: center;
+    background: #fff9f5;
+    color: #d97706;
+    vertical-align: middle !important;
+}
+
+/* Khối nhân viên */
+.nhanvien {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 6px 10px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.nhanvien:hover {
+    border-color: #ff7a00;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nhanvien span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}
+
+/* Nút X và nút Thêm */
+.btn-xoa-pc {
+    width: 18px;
+    height: 22px;
+    border-radius: 15px;
+    border: none;
+    background: #fee2e2;
+    color: #dc2626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: bold;
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.btn-xoa-pc:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.btn-them {
+    width: 100%;
+    padding: 6px;
+    border: 1px dashed #cbd5e1;
+    background: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #64748b;
+    font-size: 16px;
+    transition: all 0.2s;
+}
+
+.btn-them:hover {
+    background: #fff7ed;
+    border-color: #ff7a00;
+    color: #ff7a00;
+}
+
+/* Popup Form */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(2px);
+}
+
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 350px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.form-box button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.form-box button:first-of-type {
+    /* Nút Lưu */
+    background: #ff7a00;
+    color: white;
+    border: none;
+}
+
+.form-box button:last-of-type {
+    /* Nút Hủy */
+    background: #f1f5f9;
+    color: #475569;
+    border: none;
+}
+
+/* Container của popup (đã có sẵn nhưng tối ưu lại) */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    /* Đảm bảo popup nằm trên cùng */
+    backdrop-filter: blur(4px);
+    /* Hiệu ứng làm mờ nền */
+}
+
+/* Khung nội dung form */
+.form-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.3s ease;
+    /* Hiệu ứng hiện dần */
+}
+
+.form-box h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 20px;
+    border-bottom: 2px solid #ff7a00;
+    padding-bottom: 10px;
+}
+
+/* Các trường input/select */
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    /* Quan trọng để không bị tràn chiều ngang */
+    font-size: 14px;
+}
+
+.form-box textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Nhóm nút bấm */
+.form-box .button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.form-box button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* Nút Lưu */
+.form-box button:first-of-type {
+    background: #ff7a00;
+    color: white;
+}
+
+.form-box button:first-of-type:hover {
+    background: #e66e00;
+}
+
+/* Nút Hủy */
+.form-box button:last-of-type {
+    background: #e5e7eb;
+    color: #4b5563;
+}
+
+.form-box button:last-of-type:hover {
+    background: #d1d5db;
+}
+
+/* Hiệu ứng animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

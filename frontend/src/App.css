@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: "Be Vietnam Pro", "Roboto", "Segoe UI", Arial, sans-serif;
+    background: #f3f6fb;
+    color: #1f2937;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body.admin-mode {
+    height: 100vh;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}

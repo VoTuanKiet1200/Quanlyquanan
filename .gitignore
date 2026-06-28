@@ -1,0 +1,17 @@
+# React / Node rác
+node_modules/
+.pnp/
+.pnp.js
+dist/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# .NET Core rác
+bin/
+obj/
+.vs/
+appsettings.Development.json
+*.user

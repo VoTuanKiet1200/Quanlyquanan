@@ -1,0 +1,55 @@
+.ca-toi-page {
+
+    padding: 30px;
+
+}
+
+
+
+.ca-toi-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+}
+
+
+
+.ca-toi-table th {
+
+    background: #ff7a00;
+
+    color: white;
+
+    padding: 14px;
+
+}
+
+
+
+.ca-toi-table td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: center;
+
+}
+
+
+
+.trangthai {
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+}

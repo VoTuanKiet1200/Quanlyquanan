@@ -1,0 +1,56 @@
+.chamcong-page {
+
+    padding: 30px;
+
+}
+
+
+.chamcong-page table {
+
+    width: 100%;
+
+    background: white;
+
+    border-collapse: collapse;
+
+}
+
+
+.chamcong-page th {
+
+    background: #ff7a00;
+
+    color: white;
+
+    padding: 15px;
+
+}
+
+
+
+.chamcong-page td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+
+
+.chamcong-page button {
+
+
+    background: #16a34a;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
